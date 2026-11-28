@@ -1,7 +1,19 @@
 import 'dart:io';
 
 void main() {
-  stdout.write("Rock, Paper, Scissors (r/p/s)?");
-  final input = stdin.readLineSync();
-  print(input);
+  while (true) {
+    stdout.write("Rock, Paper, Scissors (r/p/s)?");
+
+    final input = stdin.readLineSync();
+    
+    if (input == 'r' || input == 'p' || input == 's') {
+      print('Selected: $input');
+    } else if (input == 'q') {
+      break;
+    } else {
+      print("Invalid Input");
+    }
+
+    print(input);
+  }
 }
